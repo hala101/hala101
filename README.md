@@ -1,27 +1,101 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Nilkanth Hala
-=====================================================================================================================================
+<!-- ==================== HEADER BANNER ==================== -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=200&section=header&text=Nilkanth%20Hala&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Node.js%20%E2%80%A2%20React.js%20%E2%80%A2%20AWS%20Serverless&descAlignY=60&descSize=18&animation=fadeIn" alt="Header Banner" />
+</div>
 
-Software (Backend) Developer
-----------------------------
-
-* 🌍  I'm based in Ahmedabad, India
-* ✉️  You can contact me at [halanilkanth2985@gmail.com](mailto:halanilkanth2985@gmail.com)
-* 🤝  I'm open to collaborating on Projects.
-
-### Skills
-
-
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/gnubash.svg" width="36" height="36" alt="GNU Bash" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" /></a><a href="https://www.sublimetext.com/index2" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sublimetext.svg" width="36" height="36" alt="Sublime Text" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://jquery.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/jquery-colored.svg" width="36" height="36" alt="JQuery" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://babeljs.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/babel.svg" width="36" height="36" alt="Babel" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express.svg" width="36" height="36" alt="Express" /></a><a href="https://docs.nestjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nestjs-colored.svg" width="36" height="36" alt="NestJS" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a><a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" width="36" height="36" alt="Firebase" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a><a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" width="36" height="36" alt="Google Cloud" /></a><a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored-dark.svg" width="36" height="36" alt="Amazon Web Services" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux" /></a><a href="https://apple.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/macos.svg" width="36" height="36" alt="MacOS" /></a>
+<!-- ==================== QUICK ACTION PILLS ==================== -->
+<p align="center">
+  <a href="mailto:halanilkanth2985@gmail.com">
+    <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/nilkanth-hala">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/hala101?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Open_to_Remote_%26_Freelance-238636?style=for-the-badge&logo=statuspage&logoColor=white" />
 </p>
 
+<!-- ==================== 2-COLUMN DASHBOARD ==================== -->
+<table width="100%">
+  <tr>
+    <td width="55%" valign="top">
+      <h3>🧑‍💻 About Me</h3>
+      <p>Software Engineer with <b>6+ years</b> of experience building scalable web applications, backend services, and complex business workflows.</p>
+      <ul>
+        <li>📍 Based in <b>Ahmedabad, Gujarat, India</b></li>
+        <li>⚙️ <b>Stack:</b> Node.js, React.js, Next.js, Express, NestJS, PHP</li>
+        <li>🔌 <b>APIs:</b> REST, GraphQL, Swagger/OpenAPI, Third-party & Payment Gateways</li>
+        <li>🗄️ <b>Databases:</b> MongoDB, PostgreSQL, MySQL</li>
+        <li>☁️ <b>Cloud:</b> AWS (Lambda, EC2, IAM, S3, RDS) & Alibaba Cloud</li>
+        <li>🔍 Focused on performance optimization & production RCA</li>
+      </ul>
+    </td>
+    <td width="45%" align="center" valign="middle">
+      <img src="https://github-readme-stats.vercel.app/api?username=hala101&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&rank_icon=github&include_all_commits=true&count_private=true" width="100%" alt="GitHub Stats" />
+    </td>
+  </tr>
+</table>
 
-### Socials
+<br/>
 
-<p align="left"> <a href="https://www.github.com/hala101" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/nilkanth-hala" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
+<!-- ==================== VISUAL TECH STACK ==================== -->
+<h3 align="center">🛠️ Tech Stack & Toolbox</h3>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,js,react,nextjs,express,nestjs,graphql,php&theme=dark" alt="Languages & Frameworks" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,aws,html,css,bootstrap,jquery&theme=dark" alt="Databases & Frontend" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=github,gitlab,postman,git&theme=dark" alt="Tools & Collaboration" />
+</div>
 
-### Badges
+<br/>
 
-<b>My GitHub Stats</b>
+<!-- ==================== FOCUS AREAS & SERVICES ==================== -->
+<h3>💼 Focus Areas & Engineering Capabilities</h3>
 
-<a href="http://www.github.com/hala101"><img src="https://github-readme-stats.vercel.app/api?username=hala101&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="hala101's GitHub stats" /></a>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🏗️ Full-Stack & API Engineering</h4>
+      <p><sub><b>Node.js · React.js · GraphQL · REST · AWS Lambda</b></sub></p>
+      <p>Building end-to-end SaaS features, serverless functions, tenant-aware widgets, and documented REST/GraphQL APIs for complex business workflows.</p>
+      <img src="https://img.shields.io/badge/Focus-Full--Stack_%26_APIs-1F6FEB?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>☁️ Cloud, Databases & Reliability</h4>
+      <p><sub><b>AWS · Alibaba Cloud · MongoDB · PostgreSQL · MySQL</b></sub></p>
+      <p>Schema design, query optimization, EC2/S3/RDS/IAM deployments, payment gateway integrations, and production troubleshooting via root-cause analysis.</p>
+      <img src="https://img.shields.io/badge/Status-Open_for_Opportunities-238636?style=flat-square" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- ==================== EDUCATION & LANGUAGES ==================== -->
+<p align="center">
+  <sub><b>🎓 Education:</b> B.C.A., GLS University (2020) &nbsp;·&nbsp; <b>🗣️ Languages:</b> English, Hindi, Gujarati &nbsp;·&nbsp; <b>📞 Direct:</b> halanilkanth2985@gmail.com</sub>
+</p>
+
+<br/>
+
+<!-- ==================== ANALYTICS DASHBOARD ==================== -->
+<h3 align="center">📊 Coding Activity & Metrics</h3>
+
+<div align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hala101&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="Top Languages" />
+  <img width="48%" src="https://streak-stats.demolab.com?user=hala101&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="98%" src="https://raw.githubusercontent.com/hala101/hala101/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+</div>
+
+<!-- ==================== FOOTER WAVE ==================== -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=100&section=footer" alt="Footer Wave" />
+</div>
